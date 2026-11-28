@@ -1,0 +1,26 @@
+:root{
+    /* ---------- CAPA 2: SEMÁNTICOS ---------- */
+
+    /* Fondos */
+    --color-fondo: var(--carbon-900);
+    --color-fondo-profundo: var(--carbon-950);
+    --color-superficie: var(--carbon-800);
+    --color-borde: var(--carbon-700);
+
+    /* Texto */
+    --color-texto: var(--sakura-300);          /* texto principal */
+    --color-texto-fuerte: var(--sakura-100);   /* títulos, kana */
+    --color-texto-suave: var(--carbon-300);    /* secundario */
+    --color-texto-tenue: var(--carbon-400);    /* ayudas, placeholders */
+
+    /* Interacción */
+    --color-acento: var(--sakura-300);
+    --color-acento-hover: var(--sakura-200);
+    --color-acento-activo: var(--sakura-400);
+    --color-sobre-acento: var(--carbon-900);   /* texto encima de un botón rosado */
+    --color-foco: var(--sakura-200);
+
+    /* Feedback */
+    --color-acierto: var(--verde-300);
+    --color-error: var(--coral-300);
+}

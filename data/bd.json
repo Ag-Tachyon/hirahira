@@ -1,0 +1,59 @@
+{
+  "hiragana": [
+    { "caracter": "あ", "romaji": "a", "grupo": "vocales" },
+    { "caracter": "い", "romaji": "i", "grupo": "vocales" },
+    { "caracter": "う", "romaji": "u", "grupo": "vocales" },
+    { "caracter": "え", "romaji": "e", "grupo": "vocales" },
+    { "caracter": "お", "romaji": "o", "grupo": "vocales" },
+
+    { "caracter": "か", "romaji": "ka", "grupo": "fila-k" },
+    { "caracter": "き", "romaji": "ki", "grupo": "fila-k" },
+    { "caracter": "く", "romaji": "ku", "grupo": "fila-k" },
+    { "caracter": "け", "romaji": "ke", "grupo": "fila-k" },
+    { "caracter": "こ", "romaji": "ko", "grupo": "fila-k" },
+
+    { "caracter": "さ", "romaji": "sa", "grupo": "fila-s" },
+    { "caracter": "し", "romaji": "shi", "grupo": "fila-s" },
+    { "caracter": "す", "romaji": "su", "grupo": "fila-s" },
+    { "caracter": "せ", "romaji": "se", "grupo": "fila-s" },
+    { "caracter": "そ", "romaji": "so", "grupo": "fila-s" },
+
+    { "caracter": "た", "romaji": "ta", "grupo": "fila-t" },
+    { "caracter": "ち", "romaji": "chi", "grupo": "fila-t" },
+    { "caracter": "つ", "romaji": "tsu", "grupo": "fila-t" },
+    { "caracter": "て", "romaji": "te", "grupo": "fila-t" },
+    { "caracter": "と", "romaji": "to", "grupo": "fila-t" },
+
+    { "caracter": "な", "romaji": "na", "grupo": "fila-n" },
+    { "caracter": "に", "romaji": "ni", "grupo": "fila-n" },
+    { "caracter": "ぬ", "romaji": "nu", "grupo": "fila-n" },
+    { "caracter": "ね", "romaji": "ne", "grupo": "fila-n" },
+    { "caracter": "の", "romaji": "no", "grupo": "fila-n" },
+
+    { "caracter": "は", "romaji": "ha", "grupo": "fila-h" },
+    { "caracter": "ひ", "romaji": "hi", "grupo": "fila-h" },
+    { "caracter": "ふ", "romaji": "fu", "grupo": "fila-h" },
+    { "caracter": "へ", "romaji": "he", "grupo": "fila-h" },
+    { "caracter": "ほ", "romaji": "ho", "grupo": "fila-h" },
+
+    { "caracter": "ま", "romaji": "ma", "grupo": "fila-m" },
+    { "caracter": "み", "romaji": "mi", "grupo": "fila-m" },
+    { "caracter": "む", "romaji": "mu", "grupo": "fila-m" },
+    { "caracter": "め", "romaji": "me", "grupo": "fila-m" },
+    { "caracter": "も", "romaji": "mo", "grupo": "fila-m" },
+
+    { "caracter": "や", "romaji": "ya", "grupo": "fila-y" },
+    { "caracter": "ゆ", "romaji": "yu", "grupo": "fila-y" },
+    { "caracter": "よ", "romaji": "yo", "grupo": "fila-y" },
+
+    { "caracter": "ら", "romaji": "ra", "grupo": "fila-r" },
+    { "caracter": "り", "romaji": "ri", "grupo": "fila-r" },
+    { "caracter": "る", "romaji": "ru", "grupo": "fila-r" },
+    { "caracter": "れ", "romaji": "re", "grupo": "fila-r" },
+    { "caracter": "ろ", "romaji": "ro", "grupo": "fila-r" },
+
+    { "caracter": "わ", "romaji": "wa", "grupo": "fila-w" },
+    { "caracter": "を", "romaji": "wo", "grupo": "fila-w" },
+    { "caracter": "ん", "romaji": "n",  "grupo": "fila-w" }
+  ]
+}

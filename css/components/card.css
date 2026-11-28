@@ -1,0 +1,20 @@
+/* Tarjeta de ejemplo */
+.tarjeta {
+    background: var(--color-superficie);
+    border: 1px solid var(--color-borde);
+    border-radius: var(--radio-lg);
+    padding: var(--espacio-5) var(--espacio-4);
+    text-align: center;
+}
+.kana {
+    font-family: var(--fuente-kana);
+    font-size: var(--texto-kana);
+    line-height: 1.1;
+    color: var(--color-texto-fuerte);
+}
+.romaji {
+    font-size: var(--texto-xl);
+    color: var(--color-texto-tenue);
+    min-height: 2rem;
+}
+

@@ -1,0 +1,16 @@
+.botones { display: flex; gap: var(--espacio-3); justify-content: center; margin-top: var(--espacio-4); }
+button {
+    font: inherit;
+    font-weight: 500;
+    padding: var(--espacio-2) var(--espacio-4);
+    border-radius: var(--radio-md);
+    border: 1px solid var(--color-acento);
+    background: transparent;
+    color: var(--color-acento);
+    cursor: pointer;
+}
+button.primario { background: var(--color-acento); color: var(--color-sobre-acento); }
+button:hover { border-color: var(--color-acento-hover); color: var(--color-acento-hover); }
+button.primario:hover { background: var(--color-acento-hover); color: var(--color-sobre-acento); }
+button:active { border-color: var(--color-acento-activo); }
+button:focus-visible { outline: 3px solid var(--color-foco); outline-offset: 3px; }

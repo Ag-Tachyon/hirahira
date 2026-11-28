@@ -1,0 +1,9 @@
+/* Muestras de color */
+.muestras { display: grid; grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); gap: var(--espacio-3); }
+.muestra { border: 1px solid var(--color-borde); border-radius: var(--radio-md); overflow: hidden; font-size: var(--texto-xs); }
+.muestra div { height: 3rem; }
+.muestra span { display: block; padding: var(--espacio-2); color: var(--color-texto-suave); }
+
+.estados { display: flex; gap: var(--espacio-4); }
+.ok { color: var(--color-acierto); }
+.mal { color: var(--color-error); }
