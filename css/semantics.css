@@ -4,7 +4,7 @@
     /* ========================== Colores =============================== */
 
     /* Fondos */
-    --bg-default: var(--color-neutral-900);     /* Fondo principal */
+    --bg-default: var(--color-neutral-950);     /* Fondo principal */
     --bg-surface: var(--color-neutral-800);
     --bg-brand-default: var(--color-primary-300);   /* Color principal */
     --bg-disabled: var(--color-neutral-600);
@@ -13,12 +13,14 @@
     /* Borders */
     --border-default: var(--color-neutral-400);
     --border-focus: var(--color-primary-200);
+    --border-brand: var(--color-primary-300);
     
     /* Texto */
     --text-strong: var(--color-primary-200);   /* títulos, kana */
     --text-default: var(--color-primary-300);     /* texto principal */
     --text-soft: var(--color-neutral-200);    /* secundario */
     --text-faint: var(--color-neutral-300);    /* ayudas, placeholders */
+    --text-brand: var(--color-primary-300);
     --text-on-brand: var(--color-neutral-900);   /* texto encima de un botón rosado */
     
     /* Interacción */
