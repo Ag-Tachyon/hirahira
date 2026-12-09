@@ -1,26 +1,70 @@
 :root{
     /* ---------- CAPA 1: PRIMITIVOS ---------- */
 
-    /* Sakura (rosados pastel) */
-    --sakura-50:  #fdf1f4;
-    --sakura-100: #fbe0e7;
-    --sakura-200: #f8cbd7;
-    --sakura-300: #f4b3c4; /* principal */
-    --sakura-400: #e898ae;
-    --sakura-500: #d17a93;
+    /* primary (valores de tu captura) */
+    --color-primary-50:  #FDF3F4;
+    --color-primary-100: #FCE7EC;
+    --color-primary-200: #F9D2DC;
+    --color-primary-300: #F4B3C4;
+    --color-primary-400: #EC809F;
+    --color-primary-500: #E0537E;
+    --color-primary-600: #CC3269;
+    --color-primary-700: #AB2558;
+    --color-primary-800: #90214F;
+    --color-primary-900: #7B2049;
+    --color-primary-950: #440D24;
 
     /* Carbón (negro/gris no puro) */
-    --carbon-950: #181716;
-    --carbon-900: #1f1e1d; /* fondo principal */
-    --carbon-800: #272625; /* superficies */
-    --carbon-700: #32302f; /* bordes */
-    --carbon-600: #45423f;
-    --carbon-400: #8d8884;
-    --carbon-300: #b3aca7;
+    --color-neutro-50: #F6F5F5;
+    --color-neutro-100: #E7E6E6;
+    --color-neutro-200: #D2D0CF;
+    --color-neutro-300: #B3AFAD;
+    --color-neutro-400: #8C8784;
+    --color-neutro-500: #716C69;
+    --color-neutro-600: #615D59;
+    --color-neutro-700: #524E4C;
+    --color-neutro-800: #474543;
+    --color-neutro-900: #3E3D3B;
+    --color-neutro-950: #1F1E1D;
+   
+    /* Success */
+    --color-success-50: #F3FAF5;
+    --color-success-100: #E5F3EA;
+    --color-success-200: #CBE7D4;
+    --color-success-300: #A9D6B8;
+    --color-success-400: #72B689;
+    --color-success-500: #4E9968;
+    --color-success-600: #3C7D52;
+    --color-success-700: #326343;
+    --color-success-800: #2B5038;
+    --color-success-900: #25422F;
+    --color-success-950: #102317;
 
-    /* Estados (suaves, para convivir con el rosado) */
-    --verde-300: #a9d6b8;
-    --coral-300: #f0897a;
+    /* Danger */
+    --color-danger-50: #FDF4F3;
+    --color-danger-100: #FCE7E4;
+    --color-danger-200: #FBD3CD;
+    --color-danger-300: #F7B4AA;
+    --color-danger-400: #F0897A;
+    --color-danger-500: #E5614E;
+    --color-danger-600: #D14531;
+    --color-danger-700: #B03725;
+    --color-danger-800: #913123;
+    --color-danger-900: #792E23;
+    --color-danger-950: #41140E;
+   
+    /* Warning */
+    --color-warning-50: #FFFBEB;
+    --color-warning-100: #FEF3C7;
+    --color-warning-200: #FDE68A;
+    --color-warning-300: #FCD94D;
+    --color-warning-400: #FBD024;
+    --color-warning-500: #F5C60B;
+    --color-warning-600: #D9AF06;
+    --color-warning-700: #B49209;
+    --color-warning-800: #92780E;
+    --color-warning-900: #78630F;
+    --color-warning-950: #453803;
 
     /* Tipografía */
     --fuente-kana: "Shippori Antique B1", "Hiragino Sans", "Yu Gothic", sans-serif;
