@@ -1,26 +1,43 @@
 :root{
     /* ---------- CAPA 2: SEMÁNTICOS ---------- */
 
+    /* ========================== Colores =============================== */
+
     /* Fondos */
-    --color-fondo: var(--carbon-900);
-    --color-fondo-profundo: var(--carbon-950);
-    --color-superficie: var(--carbon-800);
-    --color-borde: var(--carbon-700);
-
+    --bg-default: var(--color-neutral-900);     /* Fondo principal */
+    --bg-surface: var(--color-neutral-800);
+    --bg-brand-default: var(--color-primary-300);   /* Color principal */
+    --bg-disabled: var(--color-neutral-600);
+    --bg-inset: var(--color-neutral-950);
+    
+    /* Borders */
+    --border-default: var(--color-neutral-400);
+    --border-focus: var(--color-primary-200);
+    
     /* Texto */
-    --color-texto: var(--sakura-300);          /* texto principal */
-    --color-texto-fuerte: var(--sakura-100);   /* títulos, kana */
-    --color-texto-suave: var(--carbon-300);    /* secundario */
-    --color-texto-tenue: var(--carbon-400);    /* ayudas, placeholders */
-
+    --text-strong: var(--color-primary-200);   /* títulos, kana */
+    --text-default: var(--color-primary-300);     /* texto principal */
+    --text-soft: var(--color-neutral-200);    /* secundario */
+    --text-faint: var(--color-neutral-300);    /* ayudas, placeholders */
+    --text-on-brand: var(--color-neutral-900);   /* texto encima de un botón rosado */
+    
     /* Interacción */
-    --color-acento: var(--sakura-300);
-    --color-acento-hover: var(--sakura-200);
-    --color-acento-activo: var(--sakura-400);
-    --color-sobre-acento: var(--carbon-900);   /* texto encima de un botón rosado */
-    --color-foco: var(--sakura-200);
+    --bg-brand-pressed: var(--color-primary-400);
+    --bg-brand-hover: var(--color-primary-200);
+    --bg-surface-hover: var(--color-neutral-700);
 
-    /* Feedback */
-    --color-acierto: var(--verde-300);
-    --color-error: var(--coral-300);
+    /* éxito */
+    --bg-success: var(--color-success-950);
+    --text-success: var(--color-success-300);
+    --border-success: var(--color-success-600);
+    
+    /* error */
+    --bg-danger: var(--color-danger-950);
+    --text-danger: var(--color-danger-300);
+    --border-danger: var(--color-danger-600);
+    
+    /* ========================== Tipografía =============================== */
+
+    --font-kana-text: var(--fuente-kana);
+    --font-default-text: var(--fuente-ui);
 }
