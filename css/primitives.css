@@ -1,7 +1,7 @@
 :root{
     /* ---------- CAPA 1: PRIMITIVOS ---------- */
 
-    /* primary (valores de tu captura) */
+    /* primary */
     --color-primary-50:  #FDF3F4;
     --color-primary-100: #FCE7EC;
     --color-primary-200: #F9D2DC;
@@ -15,17 +15,17 @@
     --color-primary-950: #440D24;
 
     /* Carbón (negro/gris no puro) */
-    --color-neutro-50: #F6F5F5;
-    --color-neutro-100: #E7E6E6;
-    --color-neutro-200: #D2D0CF;
-    --color-neutro-300: #B3AFAD;
-    --color-neutro-400: #8C8784;
-    --color-neutro-500: #716C69;
-    --color-neutro-600: #615D59;
-    --color-neutro-700: #524E4C;
-    --color-neutro-800: #474543;
-    --color-neutro-900: #3E3D3B;
-    --color-neutro-950: #1F1E1D;
+    --color-neutral-50: #F6F5F5;
+    --color-neutral-100: #E7E6E6;
+    --color-neutral-200: #D2D0CF;
+    --color-neutral-300: #B3AFAD;
+    --color-neutral-400: #8C8784;
+    --color-neutral-500: #716C69;
+    --color-neutral-600: #615D59;
+    --color-neutral-700: #524E4C;
+    --color-neutral-800: #474543;
+    --color-neutral-900: #3E3D3B;
+    --color-neutral-950: #1F1E1D;
    
     /* Success */
     --color-success-50: #F3FAF5;
