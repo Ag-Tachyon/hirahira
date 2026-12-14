@@ -1,0 +1,3 @@
+/* Solo decide dónde va cada zona y cuánto espacio hay entre ellas: ancho máximo, centrado, columnas, separaciones, el cambio de una a dos 
+columnas. No pone colores, tipografías ni bordes. Eso queda en base.css (el estilo por defecto del h1, el body) y en los componentes 
+(cómo se ve una fila o el panel por dentro). */
