@@ -26,7 +26,7 @@
     /* Interacción */
     --bg-brand-pressed: var(--color-primary-400);
     --bg-brand-hover: var(--color-primary-200);
-    --bg-surface-hover: var(--color-neutral-700);
+    --bg-surface-hover: var(--color-neutral-900);
 
     /* éxito */
     --bg-success: var(--color-success-950);
