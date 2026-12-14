@@ -1,9 +1,11 @@
-@layer reset, primitives, semantics, base, btn, card, states;
+@layer reset, primitives, semantics, base, home, optionMenu, btn, card, states;
 
 @import url("./reset.css") layer(reset);
 @import url("./primitives.css") layer(primitives);
 @import url("./semantics.css") layer(semantics);
 @import url("./base.css") layer(base);
+@import url("./views/home.css") layer(home);
+@import url("./components/optionMenu.css") layer(optionMenu);
 @import url("./components/btn.css") layer(btn);
-@import url("./components/card.css") layer(card);
+@import url("./components/cardInfo.css") layer(cardInfo);
 @import url("./states.css") layer(states);
