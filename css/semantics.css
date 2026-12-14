@@ -19,7 +19,7 @@
     --text-strong: var(--color-primary-200);   /* títulos, kana */
     --text-default: var(--color-primary-300);     /* texto principal */
     --text-soft: var(--color-neutral-200);    /* secundario */
-    --text-faint: var(--color-neutral-300);    /* ayudas, placeholders */
+    --text-faint: var(--color-neutral-400);    /* ayudas, placeholders */
     --text-brand: var(--color-primary-300);
     --text-on-brand: var(--color-neutral-900);   /* texto encima de un botón rosado */
     
