@@ -1,0 +1,10 @@
+.info__container{
+    margin-top: 2%;
+    width: 100%;
+    /* background-color: red; */
+
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: var(--space-section);
+    align-items: start;
+}
